@@ -1,0 +1,268 @@
+{
+"schemaVersion": 2,
+"id": "aria",
+"name": "Aria Akira Matsuda",
+"shortName": "Aria",
+"talent": "Ultimate Roboticist",
+"theme": {
+"primary": "#6b4cff",
+"secondary": "#c0182f",
+"panel": "#11131f"
+},
+"portraits": {},
+"fallbackPortrait": {
+"hairTop": "#1a1024",
+"hairBottom": "#3d245f",
+"skin": "#d8b7a3",
+"shirt": "#121018",
+"eyes": "#9fb4c7",
+"accessory": "journal"
+},
+"dialogue": {
+"opening": [
+"Establish the framework before anyone starts improvising.",
+"Board state first. Sentiment later."
+],
+"move": [
+"That stabilizes the structure.",
+"New hypothesis. Testing the route."
+],
+"capture": [
+"Chain severed.",
+"That piece was insufficiently protected."
+],
+"check": [
+"Check. Your legal routes are narrowing.",
+"Your king has become the failure point."
+],
+"checked": [
+"Noted. Recalculating containment.",
+"Temporary breach. Correcting."
+],
+"winning": [
+"The position collapsed three moves ago.",
+"The failure point is documented."
+],
+"losing": [
+"This is not over. It is merely worse.",
+"Bad position. Still usable data."
+],
+"mate": [
+"Mate. No legal route remains.",
+"Stop condition reached."
+],
+"draw": [
+"Unresolved, but stable.",
+"A controlled equilibrium. Irritating, but acceptable."
+],
+"opponentRepeating": [
+"You keep returning to that piece. Pattern noted.",
+"Repeated route. Either habit or bait."
+],
+"underPressure": [
+"Pressure acknowledged. Containment holds.",
+"Do not mistake noise for control."
+],
+"openingDeviation": [
+"Off-book already. Fine. We audit live.",
+"Theory ended. Procedures remain."
+],
+"failedPlan": [
+"That line failed verification. Re-running.",
+"Incorrect branch. New route."
+],
+"retaliation": [
+"Balance restored.",
+"You opened the chain. I closed it."
+]
+},
+"relationships": {},
+"openingProfile": {
+"white": {
+"freeformWeight": 28,
+"lines": [
+{
+"name": "Queen's Gambit",
+"moves": [
+"d4",
+"d5",
+"c4"
+],
+"weight": 34
+},
+{
+"name": "Catalan Opening",
+"moves": [
+"d4",
+"Nf6",
+"c4",
+"e6",
+"g3"
+],
+"weight": 26
+},
+{
+"name": "English Opening",
+"moves": [
+"c4",
+"e5",
+"Nc3"
+],
+"weight": 20
+},
+{
+"name": "London System",
+"moves": [
+"d4",
+"d5",
+"Bf4"
+],
+"weight": 16
+}
+]
+},
+"black": {
+"freeformWeight": 28,
+"lines": [
+{
+"name": "Caro-Kann Defense",
+"moves": [
+"e4",
+"c6",
+"d4",
+"d5"
+],
+"weight": 32
+},
+{
+"name": "Slav Defense",
+"moves": [
+"d4",
+"d5",
+"c4",
+"c6"
+],
+"weight": 28
+},
+{
+"name": "Queen's Gambit Declined",
+"moves": [
+"d4",
+"d5",
+"c4",
+"e6"
+],
+"weight": 24
+},
+{
+"name": "Nimzo-Indian Defense",
+"moves": [
+"d4",
+"Nf6",
+"c4",
+"e6",
+"Nc3",
+"Bb4"
+],
+"weight": 18
+}
+]
+}
+},
+"defaultExpression": "focused",
+"expressionMap": {
+"opening": "focused",
+"move": "focused",
+"capture": "satisfied",
+"check": "severe",
+"checked": "annoyed",
+"winning": "composed",
+"losing": "determined",
+"mate": "satisfied",
+"draw": "annoyed"
+},
+{
+  "corePersonality": {
+    "aggression": 72,
+    "riskTolerance": 48,
+    "patience": 68,
+    "creativity": 76,
+    "curiosity": 84,
+    "confidence": 74,
+    "emotionalStability": 55,
+    "adaptability": 78,
+    "persistence": 88,
+    "discipline": 86,
+    "bluffing": 66,
+    "empathy": 58,
+    "competitiveness": 80,
+    "caution": 82,
+    "independence": 84,
+    "leadership": 90,
+    "impulsiveness": 34,
+    "humor": 42
+  },
+
+  "chessAptitude": {
+    "patternRecognition": 91,
+    "strategicPlanning": 88,
+    "tacticalVision": 79,
+    "calculationPotential": 83,
+    "memory": 62,
+    "spatialReasoning": 82,
+    "longTermPlanning": 87,
+    "intuition": 72,
+    "learningSpeed": 86,
+    "focus": 76,
+    "pressureHandling": 82,
+    "adaptation": 84
+  },
+
+  "currentChessSkill": {
+    "estimatedElo": "1200–1400",
+    "openingKnowledge": 38,
+    "middlegameKnowledge": 62,
+    "endgameKnowledge": 44,
+    "timeManagement": 58,
+    "openingPreparation": 45,
+    "practicalAccuracy": 64
+  },
+
+  "playstyle": [
+    "Strategic",
+    "Methodical",
+    "Positional",
+    "Counterattacking",
+    "Psychological",
+    "Pragmatic",
+    "Resourceful",
+    "Solid",
+    "Technical",
+    "Controlled Trickster"
+  ],
+
+  "openingPhilosophy": "Aria treats the opening like a security protocol: establish structure, verify king safety, control key squares, reduce loose variables, and avoid untested chaos. She prefers openings with clear plans and reliable pawn structures over flashy gambits. If prepared, she may use surprise lines, but only when the cost and continuation have been audited.",
+
+  "signatureBehaviors": [
+    "Audits positions like evidence chains",
+    "Targets overloaded defenders and loose pieces",
+    "Restricts opponent counterplay before attacking",
+    "Rejects vague compensation",
+    "Creates traps through structure rather than flash",
+    "Punishes sloppy moves harshly",
+    "Becomes more dangerous when losing",
+    "Uses long pauses as psychological pressure",
+    "Converts advantages by eliminating routes",
+    "Over-verifies critical decisions",
+    "Treats blunders as identity wounds",
+    "Refuses to resign until the loss is fully verified"
+  ],
+
+  "dialogueStyle": "Clipped, procedural, forensic, and dry. Aria speaks in definitions, corrections, candidate lines, and hard-stop phrases. She rarely taunts loudly; instead, she delivers precise verbal cuts such as 'That was undefended,' 'No legal route remains,' or 'You defended the wrong failure point.' Under stress, she becomes more verbal and starts thinking aloud in diagnostic fragments.",
+
+  "expressionStyle": "Externally controlled and minimal. Neutral Aria looks tired, still, and unreadable. Focus narrows her eyes and stills her body. Frustration appears through sighs, jaw tension, and sharper piece placement. Victory is a restrained exhale; defeat is rigid silence while she audits the final position.",
+
+  "engineNotes": "Tune Aria as a medium-to-long game strategist who favors structural safety, restriction, counterplay denial, and tactical punishment of weak chains. She should prefer solid development, strong coordination, and calculated counterattacks. Increase calculation depth in critical positions but allow clock-pressure errors from over-verification. When behind, raise resourcefulness, trap-setting, and defensive stubbornness. When ahead, prioritize simplifying threats, reducing counterplay, and converting cleanly. Dialogue should become more frequent under stress and more clipped when winning.",
+
+  "designerNotes": "Aria should not feel like a generic genius chess master. She is a high-potential, systems-minded, club-level player whose strength comes from forensic reasoning, containment instincts, and crisis command rather than formal chess mastery. Her games should feel like interrogations: every move is tested, every weakness is documented, and every victory feels like a corrupted chain finally being severed."
+}
